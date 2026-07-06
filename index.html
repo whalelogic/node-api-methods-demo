@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keith THomson</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>AJAX Methods GET and PUT</h1>
+    <p> AJAX sends a get request to URL is http://jsonplaceholder.com/posts</p>
+
+    <div class="container">
+        <h2>GET Request</h2>
+        <button id="getRequest">GET Post #1</button>
+        <h4>Response:</h4>
+        <div id="getResponse"></div>
+    </div>
+
+    <div class="container">
+        <h2>PUT Request with Title and Body</h2>
+        <form id="putForm">
+            <input type="text" id="putReqTitle" placeholder="Enter title">
+            <input type="text" id="putReqBody" placeholder="Enter body">
+            <button type="submit">PUT Post</button>
+        </form>
+        <h4>Response:</h4>
+        <div id="putResponse"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
